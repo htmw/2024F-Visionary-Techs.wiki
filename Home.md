@@ -1,33 +1,14 @@
-Welcome to the 2024F-Visionary-Techs wiki!
-# DestinEase-Computer Science Capstone Project CS691
+***********Welcome to the 2024F-Visionary-Techs wiki!***************
+
+**# DestinEase-Computer Science Capstone Project CS691**
 
 ![Gemini_Generated_Image_9cuwod9cuwod9cuw](https://github.com/user-attachments/assets/3faf1ed0-fa4a-4bf4-bfb0-7e9d5db92948)
 
 # DestinEase Project Description 
-DestinEase is an innovative AI-driven Platform Desined to provide travelers with personalized destination attractions. By analyzing user preferences such as budget ,food and whether and others
 
-For Travelers
-
-Who seek travel recommendations based on their preferences
-
-the DestinEase App
-
-Is a smart recommendation system
-
-That provides personal travel recommendations
-
-Unlike generic travel guides or manually searching for destinations,
-
-our application leverages user data and machine learning to offer highly relevant and personalized destination recommendations.
-
-BENEFIT OUTCOMES : •Improved travel planning efficiency: Users can find their ideal destinations attractions and activities and accommodations faster, reducing the time spent on manual research.
-
-•Cost-effective trip planning
-
-•Real-time data integration: Users get accurate weather and price data
+DestinEase is an AI-driven platform that provides personalized travel recommendations by analyzing user preferences like budget, food, and weather. It offers a smart recommendation system that surpasses generic guides by using machine learning to deliver relevant suggestions. Benefits include improved travel planning efficiency, cost-effective trip planning, and real-time data integration for accurate weather and pricing.
 
 # TEAM MEMBERS
-
 
 ![WhatsApp Image 2024-09-24 at 2 33 00 PM](https://github.com/user-attachments/assets/f06fcfb0-1991-462f-b5a7-86305c4d6c72)
 
