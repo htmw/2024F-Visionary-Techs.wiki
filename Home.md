@@ -1,4 +1,5 @@
 Welcome to the 2024F-Visionary-Techs wiki!
+# DestinEase-Computer Science Capstone Project CS691
 # DestinEase Project Description 
 DestinEase is an innovative AI-driven Platform Desined to provide travelers with personalized destination attractions. By analyzing user preferences such as budget ,food and whether and others
 
