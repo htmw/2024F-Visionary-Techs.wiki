@@ -59,6 +59,12 @@ An overview of how you are going to implement this project goes here
 # JAVA SCRIPT 
 ![478d85330087acd75c9ffa664f61071c](https://github.com/user-attachments/assets/d619411d-7e99-4693-a78b-8fc8e402e16e)
 
+#  Azure Web app
+![icons8-azure-96](https://github.com/user-attachments/assets/1f52e474-6f64-43fd-b95d-151e13c79c9e)
+
+# MySQL
+![image](https://github.com/user-attachments/assets/cdfb72de-1789-437a-b0e1-cf8eec061890)
+
 
 
 
