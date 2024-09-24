@@ -51,7 +51,8 @@ An overview of how you are going to implement this project goes here
 ![python-logo-master-v3-TM](https://github.com/user-attachments/assets/bf07c54e-503d-46d0-9f8c-e6af99c1c448)
 
 # HTML
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" />
+![icons8-html-logo-96](https://github.com/user-attachments/assets/473931c5-5ae9-4bc8-911e-6b6291f290c6)
+
 
 
 
