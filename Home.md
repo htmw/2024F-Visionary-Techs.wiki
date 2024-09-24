@@ -83,6 +83,13 @@ An overview of how you are going to implement this project goes here
 # Tensor Flow
 ![image](https://github.com/user-attachments/assets/57707c5e-4e9f-494d-bb28-1402bc3bdff0)
 
+# VS Code
+![icons8-vs-code-100](https://github.com/user-attachments/assets/f47f4da2-8e48-4cd1-9554-e1f7e61fe11d)
+
+# CS691 - Fall 2024 Deliverables
+
+# Presentations (Sprint Reviews)
+
 
 
 
