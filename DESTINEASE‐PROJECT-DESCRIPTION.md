@@ -14,3 +14,10 @@ Unlike generic travel guides or manually searching for destinations,
 
 our application leverages user data and machine learning to offer highly relevant and personalized destination recommendations.
 
+BENEFIT OUTCOMES :
+•Improved travel planning efficiency: Users can find their ideal destinations attractions and activities and accommodations faster, reducing the time spent on manual research.
+
+•Cost-effective trip planning
+
+•Real-time data integration: Users get accurate weather and price data
+
