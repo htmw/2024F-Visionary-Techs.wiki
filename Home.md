@@ -47,5 +47,5 @@ An overview of how you are going to implement this project goes here
 # Languages and Tools
 
 #  Python
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+ ![alt text](https://github.com/your-repo/your-image.png)
 
