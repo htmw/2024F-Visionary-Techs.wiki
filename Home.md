@@ -88,7 +88,19 @@ An overview of how you are going to implement this project goes here
 
 # CS691 - Fall 2024 Deliverables
 
+
+
 # Presentations (Sprint Reviews)
+
+
+
+# Retrospective
+
+
+# Team Working Agreement
+
+
+
 
 
 
