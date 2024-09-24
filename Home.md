@@ -72,6 +72,17 @@ An overview of how you are going to implement this project goes here
 ![image](https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a)
 
 # React
+![icons8-react-native-128](https://github.com/user-attachments/assets/9a59a845-25fe-40c1-9771-c2481a20c749)
+
+# Docker
+![icons8-docker-100](https://github.com/user-attachments/assets/faf986f2-7646-4046-91e6-17d83bbaeedc)
+
+# Azure
+![icons8-azure-100](https://github.com/user-attachments/assets/0e79d729-e2bd-4cca-8ff0-c96a613f28ee)
+
+# Tensor Flow
+![image](https://github.com/user-attachments/assets/57707c5e-4e9f-494d-bb28-1402bc3bdff0)
+
 
 
 
