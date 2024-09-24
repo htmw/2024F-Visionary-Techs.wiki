@@ -1,5 +1,7 @@
 
 ![WhatsApp Image 2024-09-24 at 2 33 00 PM](https://github.com/user-attachments/assets/f06fcfb0-1991-462f-b5a7-86305c4d6c72)
+Ramanjul Reddy
+(rk01403n@pace.edu)
 ![WhatsApp Image 2024-09-23 at 7 41 37 PM](https://github.com/user-attachments/assets/aa2a08e5-5e39-4e12-a25e-b8d9e5b4c55b)
 ![WhatsApp Image 2024-09-23 at 6 05 53 PM](https://github.com/user-attachments/assets/c9e89296-25fa-4c26-a98f-b6dfe374555b)
 ![WhatsApp Image 2024-09-23 at 1 38 06 PM](https://github.com/user-attachments/assets/e2c1efc9-746c-4835-8177-98d6a9be9ddd)
