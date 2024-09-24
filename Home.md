@@ -47,5 +47,5 @@ An overview of how you are going to implement this project goes here
 # Languages and Tools
 
 #  Python
- ![alt text](https://github.com/your-repo/your-image.png)
+
 
