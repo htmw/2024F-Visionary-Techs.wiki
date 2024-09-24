@@ -47,8 +47,8 @@ An overview of how you are going to implement this project goes here
 # Languages and Tools
 
 #  Python
+![icons8-python-96](https://github.com/user-attachments/assets/f46b380d-0ed5-4e9f-bb47-7afebe547b26)
 
-![python-logo-master-v3-TM](https://github.com/user-attachments/assets/bf07c54e-503d-46d0-9f8c-e6af99c1c448)
 
 # HTML
 ![icons8-html-logo-96](https://github.com/user-attachments/assets/473931c5-5ae9-4bc8-911e-6b6291f290c6)
