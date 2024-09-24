@@ -53,6 +53,13 @@ An overview of how you are going to implement this project goes here
 # HTML
 ![icons8-html-logo-96](https://github.com/user-attachments/assets/473931c5-5ae9-4bc8-911e-6b6291f290c6)
 
+# css
+![icons8-css-logo-100](https://github.com/user-attachments/assets/30553590-7bf5-411b-ae1e-af4e210ca9ef)
+
+# JAVA SCRIPT 
+![478d85330087acd75c9ffa664f61071c](https://github.com/user-attachments/assets/8b166235-125e-4243-8ca6-af44bc5d088f)
+
+
 
 
 
