@@ -5,9 +5,30 @@ Ramanjul Reddy
 rk01403n@pace.edu
 
 ![WhatsApp Image 2024-09-23 at 7 41 37 PM](https://github.com/user-attachments/assets/aa2a08e5-5e39-4e12-a25e-b8d9e5b4c55b)
+
+Sandhyasri Kandimalla
+sk85408n@pace.edu
+
 ![WhatsApp Image 2024-09-23 at 6 05 53 PM](https://github.com/user-attachments/assets/c9e89296-25fa-4c26-a98f-b6dfe374555b)
+
+Srija Vanka
+Sv90712n@pace.edu
+
+
 ![WhatsApp Image 2024-09-23 at 1 38 06 PM](https://github.com/user-attachments/assets/e2c1efc9-746c-4835-8177-98d6a9be9ddd)
+
+Sateesh
+sb01975n@pace.edu
+
 ![WhatsApp Image 2024-09-23 at 1 01 40 PM](https://github.com/user-attachments/assets/6fd69022-4004-4e82-b5de-1c1168213b79)
+
+Siva Naga Mahesh Kadem
+Sk39440n@pace.edu
+
 ![WhatsApp Image 2024-09-23 at 11 56 02 AM](https://github.com/user-attachments/assets/6c491d5d-b425-4afd-a418-94e2d51adad3)
+
+Manish Chowdary Veeravalli
+MV47402N@PACE.EDU
+
 
 
