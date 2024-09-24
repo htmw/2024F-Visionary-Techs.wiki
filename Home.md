@@ -1,4 +1,4 @@
-***********Welcome to the 2024F-Visionary-Techs wiki!***************
+# ***********Welcome to the 2024F-Visionary-Techs wiki!***************
 
 **# DestinEase-Computer Science Capstone Project CS691**
 
@@ -67,6 +67,11 @@ An overview of how you are going to implement this project goes here
 
 # Git Hub
 ![icons8-github-100](https://github.com/user-attachments/assets/6c7fa6fb-41d1-49ff-9706-6a7cada02371)
+
+# Jira
+![image](https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a)
+
+# React
 
 
 
