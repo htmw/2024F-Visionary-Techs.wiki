@@ -99,8 +99,11 @@ An overview of how you are going to implement this project goes here
 # Product Personas
 
 [Persona 1](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Personas/Persona1.png)
+
 [Persona 2](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Personas/Persona2.png)
+
 [Persona 3](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Personas/Persona3.png)
+
 [Persona 4](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Personas/Persona4.png)
 
 
