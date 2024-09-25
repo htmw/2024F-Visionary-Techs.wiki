@@ -7,6 +7,7 @@
 # DestinEase Project Description 
 
 DestinEase is an AI-driven platform that provides personalized travel recommendations by analyzing user preferences like budget, food, and weather. It offers a smart recommendation system that surpasses generic guides by using machine learning to deliver relevant suggestions. Benefits include improved travel planning efficiency, cost-effective trip planning, and real-time data integration for accurate weather and pricing.
+[View Project Description in PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.pdf) | [Download Project Description in Docx](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.docx)
 
 # TEAM MEMBERS
 
