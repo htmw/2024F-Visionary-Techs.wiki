@@ -1,46 +1,33 @@
-***********Welcome to the 2024F-Visionary-Techs wiki!***************
 
 # DestinEase-Computer Science Capstone Project CS691
 
 <img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Logo/Logo.jpeg" title="AWS" alt="AWS" width="160" height="120"/>&nbsp;
 
+***
 # DestinEase Project Description 
 
 DestinEase is an AI-driven platform that provides personalized travel recommendations by analyzing user preferences like budget, food, and weather. It offers a smart recommendation system that surpasses generic guides by using machine learning to deliver relevant suggestions. Benefits include improved travel planning efficiency, cost-effective trip planning, and real-time data integration for accurate weather and pricing.
+
 [View Project Description in PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.pdf) | [Download Project Description in Docx](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Project%20Description/DestinEase%20Project%20Description.docx)
 
-# TEAM MEMBERS
+***
 
+## Team Members
 
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Ram.jpg" width="250"><br />Ramanjul Reddy Kotlo(<a href="mailto:rk01403n@pace.edu">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+  </tr>
+</table>
 
-Ramanjul Reddy
-rk01403n@pace.edu
-
-![WhatsApp Image 2024-09-23 at 7 41 37 PM](https://github.com/user-attachments/assets/aa2a08e5-5e39-4e12-a25e-b8d9e5b4c55b)
-
-Sandhyasri Kandimalla
-sk85408n@pace.edu
-
-![WhatsApp Image 2024-09-23 at 6 05 53 PM](https://github.com/user-attachments/assets/c9e89296-25fa-4c26-a98f-b6dfe374555b)
-
-Srija Vanka
-Sv90712n@pace.edu
-
-
-![WhatsApp Image 2024-09-23 at 1 38 06 PM](https://github.com/user-attachments/assets/e2c1efc9-746c-4835-8177-98d6a9be9ddd)
-
-Sateesh
-sb01975n@pace.edu
-
-![WhatsApp Image 2024-09-23 at 1 01 40 PM](https://github.com/user-attachments/assets/6fd69022-4004-4e82-b5de-1c1168213b79)
-
-Siva Naga Mahesh Kadem
-Sk39440n@pace.edu
-
-![WhatsApp Image 2024-09-23 at 11 56 02 AM](https://github.com/user-attachments/assets/6c491d5d-b425-4afd-a418-94e2d51adad3)
-
-Manish Chowdary Veeravalli
-MV47402N@PACE.EDU
+***
 
 # Project Design 
 An overview of how you are going to implement this project goes here
