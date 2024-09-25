@@ -1,8 +1,8 @@
-# ***********Welcome to the 2024F-Visionary-Techs wiki!***************
+***********Welcome to the 2024F-Visionary-Techs wiki!***************
 
-**# DestinEase-Computer Science Capstone Project CS691**
+# DestinEase-Computer Science Capstone Project CS691
 
-![Gemini_Generated_Image_9cuwod9cuwod9cuw](https://github.com/user-attachments/assets/3faf1ed0-fa4a-4bf4-bfb0-7e9d5db92948)
+https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Logo/Logo.jpeg
 
 # DestinEase Project Description 
 
@@ -10,7 +10,7 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 
 # TEAM MEMBERS
 
-![WhatsApp Image 2024-09-24 at 2 33 00 PM](https://github.com/user-attachments/assets/f06fcfb0-1991-462f-b5a7-86305c4d6c72)
+
 
 Ramanjul Reddy
 rk01403n@pace.edu
