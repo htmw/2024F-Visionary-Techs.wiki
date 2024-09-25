@@ -2,7 +2,7 @@
 
 # DestinEase-Computer Science Capstone Project CS691
 
-https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Logo/Logo.jpeg
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Logo/Logo.jpeg" title="AWS" alt="AWS" width="160" height="120"/>&nbsp;
 
 # DestinEase Project Description 
 
