@@ -34,46 +34,91 @@ An overview of how you are going to implement this project goes here
 
 # Languages and Tools
 
-#  Python
-![icons8-python-96](https://github.com/user-attachments/assets/f46b380d-0ed5-4e9f-bb47-7afebe547b26)
+## Programming Languages
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
+      <br />HTML5
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="120" height="120"/>
+      <br />CSS3
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>
+      <br />JavaScript
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
+      <br />Python
+    </td>
+    </tr>
+</table>
 
+## Frameworks
 
-# HTML
-![icons8-html-logo-96](https://github.com/user-attachments/assets/473931c5-5ae9-4bc8-911e-6b6291f290c6)
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>
+      <br />React
+    </td>
+    <td align="center" valign="center">
+      <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" title="Flask" alt="flask" width="120" height="120"/>
+      <br />Flask
+    </td>
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="NodeJS" alt="flask" width="120" height="120"/>
+      <br />NodeJS
+    </td>
+   </tr>
+</table>
 
-# css
-![icons8-css-logo-100](https://github.com/user-attachments/assets/30553590-7bf5-411b-ae1e-af4e210ca9ef)
+## Libraries
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
+      <br />TensorFlow
+    </td>
+   </tr>
+</table>
 
-# JAVA SCRIPT 
-![478d85330087acd75c9ffa664f61071c](https://github.com/user-attachments/assets/d619411d-7e99-4693-a78b-8fc8e402e16e)
+## Databases
 
-#  Azure Web app
-![icons8-azure-96](https://github.com/user-attachments/assets/1f52e474-6f64-43fd-b95d-151e13c79c9e)
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="Firebase" width="120" height="120"/>
+      <br />MongoDB
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg" title="PostgreSQL" alt="Firebase" width="120" height="120"/>
+      <br />PostgreSQL
+    </td>
+  </tr>
+</table>
 
-# MySQL
-![image](https://github.com/user-attachments/assets/cdfb72de-1789-437a-b0e1-cf8eec061890)
+## Tools
 
-# Git Hub
-![icons8-github-100](https://github.com/user-attachments/assets/6c7fa6fb-41d1-49ff-9706-6a7cada02371)
-
-# Jira
-![image](https://github.com/user-attachments/assets/952361c2-2b4a-4c69-8b62-429026d9587a)
-
-# React
-![icons8-react-native-128](https://github.com/user-attachments/assets/9a59a845-25fe-40c1-9771-c2481a20c749)
-
-# Docker
-![icons8-docker-100](https://github.com/user-attachments/assets/faf986f2-7646-4046-91e6-17d83bbaeedc)
-
-# Azure
-![icons8-azure-100](https://github.com/user-attachments/assets/0e79d729-e2bd-4cca-8ff0-c96a613f28ee)
-
-# Tensor Flow
-![image](https://github.com/user-attachments/assets/57707c5e-4e9f-494d-bb28-1402bc3bdff0)
-
-# VS Code
-![icons8-vs-code-100](https://github.com/user-attachments/assets/f47f4da2-8e48-4cd1-9554-e1f7e61fe11d)
-
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>
+      <br />VSCode
+    </td>
+    <td align="center" valign="center">
+      <img src="https://raw.githubusercontent.com/BrewingTechnologies/QuickLearning/main/Languages%20and%20Tools/github.jpg" title="Github" alt="Github" width="120" height="120"/>
+      <br />Github
+    </td>
+    <td align="center" valign="center">
+      <img src="https://user-images.githubusercontent.com/25181517/183912952-83784e94-629d-4c34-a961-ae2ae795b662.png" title="Jira" alt="Jira" width="120" height="120"/>
+      <br />Jira
+    </td>
+  </tr>
+</table>
 ***
 # CS691 - Fall 2024 Deliverables
 
