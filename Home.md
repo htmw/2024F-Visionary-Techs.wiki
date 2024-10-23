@@ -160,7 +160,7 @@ An overview of how you are going to implement this project goes here
 
 # Diagrams
 
-[Architectural Diagram]()https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Architecture%20Diagram.png
+[Architectural Diagram](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Architecture%20Diagram.png)
 
 [Sequence Diagram](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Sequence%20Diagram.png)
 
