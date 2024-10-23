@@ -187,7 +187,7 @@ An overview of how you are going to implement this project goes here
 
 # User Stories
 ## Sprint 1
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.pdfhttps://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.xlsx) | [View User Stories Spreadsheet as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.xlsx)
 
 # Application Test Cases
 ## Sprint 1
