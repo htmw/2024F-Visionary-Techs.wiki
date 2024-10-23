@@ -134,18 +134,18 @@ An overview of how you are going to implement this project goes here
 
 ## Sprint 1
 
-[Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
+[Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=-KZSHiMnsCY) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%201/Sprint%201%20Deliverable%20Presentation.mp4)
     
- [1a. View Deliverable 1 Presentation Slides as PDF]()
+ [1a. View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/Sprint%201/Sprint%201%20Deliverable%20Presentation.pdf)
  
-  [1b. Download Deliverable 1 Presentation Slides as PowerPoint]()
+  [1b. Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/Sprint%201/Sprint%201%20Deliverable%20Presentation.pptx)
 
- [1c. Sprint 1 Front-End Source Code]() | [Sprint 1 Backend Source Code]()
+ [1c. Sprint 1 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 1 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
 
 # Sprint Burndown Charts and Completed Tasks
 
 ## Sprint 1 
-[Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]()
+[Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Burndown%20chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Completed%20tasks.png)
 
 # Retrospective
 
@@ -153,20 +153,20 @@ An overview of how you are going to implement this project goes here
    [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=V6kRPZciaxA) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%200/Sprint%200%20Retrospective.mp4)
 
 ## Sprint 1
-   [Watch Deliverable 1 Retrospective]() | [Download Deliverable 1 Retrospective]()
+   [Watch Deliverable 1 Retrospective](https://www.youtube.com/watch?v=hkazEGwAYBk&feature=youtu.be) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%201/Sprint%201%20Retrospective.mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.docx)
 
 # Diagrams
 
-[Architectural Diagram]()
+[Architectural Diagram]()https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Architecture%20Diagram.png
 
-[Sequence Diagram]()
+[Sequence Diagram](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Sequence%20Diagram.png)
 
-[Class Diagram]()
+[Context Diagram](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Context%20Diagram.png)
 
-[ER Diagram]()
+[ER Diagram](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/ER%20Diagram.png)
 
 
 
@@ -187,11 +187,11 @@ An overview of how you are going to implement this project goes here
 
 # User Stories
 ## Sprint 1
-[View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.pdfhttps://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.xlsx) | [View User Stories Spreadsheet as Excel Workbook]()
 
 # Application Test Cases
 ## Sprint 1
-[View Test Cases Spreadsheet as PDF]() | [View Test Cases Spreadsheet as Excel Workbook]()
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Test%20Cases.xlsx)
 
 
 
