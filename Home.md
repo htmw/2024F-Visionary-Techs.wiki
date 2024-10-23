@@ -141,21 +141,32 @@ An overview of how you are going to implement this project goes here
   [1b. Download Deliverable 1 Presentation Slides as PowerPoint]()
 
  [1c. Sprint 1 Front-End Source Code]() | [Sprint 1 Backend Source Code]()
+
+# Sprint Burndown Charts and Completed Tasks
+
+## Sprint 1 
+[Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]()
+
 # Retrospective
+
+## Sprint 0
    [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=V6kRPZciaxA) | [Download Deliverable 0 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%200/Sprint%200%20Retrospective.mp4)
+
+## Sprint 1
+   [Watch Deliverable 1 Retrospective]() | [Download Deliverable 1 Retrospective]()
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.docx)
 
 # Diagrams
 
-[Architectual Diagram]
+[Architectural Diagram]()
 
-[Sequence Diagram]
+[Sequence Diagram]()
 
-[Class Diagram]
+[Class Diagram]()
 
-[ER Diagram]
+[ER Diagram]()
 
 
 
@@ -173,6 +184,14 @@ An overview of how you are going to implement this project goes here
 [Persona 3](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Personas/Persona3.png)
 
 [Persona 4](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Personas/Persona4.png)
+
+# User Stories
+## Sprint 1
+[View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
+
+# Application Test Cases
+## Sprint 1
+[View Test Cases Spreadsheet as PDF]() | [View Test Cases Spreadsheet as Excel Workbook]()
 
 
 
