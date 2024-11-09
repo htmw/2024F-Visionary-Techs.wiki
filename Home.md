@@ -120,6 +120,12 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
+## Project Name Final Application Artifacts
+### Application Manuals
+
+### Project Name Technical Paper
+[View Technical Paper as PDF]() | [Download Technical Paper as Word Document]()
+
 # CS691 - Fall 2024 Deliverables
 
 
