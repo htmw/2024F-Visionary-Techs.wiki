@@ -148,6 +148,17 @@ An overview of how you are going to implement this project goes here
 
  [1c. Sprint 1 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 1 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
 
+## Sprint 2
+
+[Watch Deliverable 2 Presentation Video]() | [Download Deliverable 2 Presentation Video]()
+    
+ [2a. View Deliverable 2 Presentation Slides as PDF]()
+ 
+ [2b. Download Deliverable 2 Presentation Slides as PowerPoint]()
+
+ [2c. Sprint 2 Front-End Source Code]() | [Sprint 2 Backend Source Code]()
+
+
 # Sprint Burndown Charts and Completed Tasks
 
 ## Sprint 1 
@@ -160,6 +171,10 @@ An overview of how you are going to implement this project goes here
 
 ## Sprint 1
    [Watch Deliverable 1 Retrospective](https://www.youtube.com/watch?v=hkazEGwAYBk&feature=youtu.be) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%201/Sprint%201%20Retrospective.mp4)
+
+# Sprint Planning ceremony
+## Sprint 2
+[Watch Sprint 2 Sprint Planning Ceremony]() | [Click here to download mp4 File]()
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.docx)
