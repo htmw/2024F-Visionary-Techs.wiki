@@ -174,7 +174,7 @@ An overview of how you are going to implement this project goes here
 
 # Sprint Planning ceremony
 ## Sprint 2
-[Watch Sprint 2 Sprint Planning Ceremony]() | [Click here to download mp4 File]()
+[Watch Sprint 2 Sprint Planning Ceremony](https://www.youtube.com/watch?v=SgpZQTTIiZE) | [Click here to download mp4 File](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%20Planning/sprint%202/Sprint%202%20Planning.mp4)
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.docx)
