@@ -165,7 +165,7 @@ An overview of how you are going to implement this project goes here
 [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Diagrams/Burndown%20chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Completed%20tasks.png)
 
 ## Sprint 2
-[Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
+[Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Burndown%20Chart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Completed%20Tasks.png)
 
 # Retrospective
 
