@@ -217,14 +217,14 @@ An overview of how you are going to implement this project goes here
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/User%20Stories.xlsx)
 
 ## Sprint 2
-[View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20User%20Stories/Sprint%202%20User%20Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20User%20Stories/Sprint%202%20User%20Stories.xlsx)
 
 # Application Test Cases
 ## Sprint 1
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Test%20Cases.xlsx)
 
 ## Sprint 2
-[View Test Cases Spreadsheet as PDF]() | [View Test Cases Spreadsheet as Excel Workbook]()
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Test%20Cases/Sprint%202%20Test%20cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Test%20Cases/Sprint%202%20Test%20cases.xlsx)
 
 
 
