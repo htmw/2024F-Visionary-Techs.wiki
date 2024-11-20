@@ -123,7 +123,7 @@ An overview of how you are going to implement this project goes here
 ## Project Name Final Application Artifacts
 ### Application Manuals
 
-### Project Name Technical Paper
+### DESTINEASE Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.docx)
 
 # CS691 - Fall 2024 Deliverables
