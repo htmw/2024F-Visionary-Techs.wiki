@@ -152,11 +152,11 @@ An overview of how you are going to implement this project goes here
 
 [Watch Deliverable 2 Presentation Video]() | [Download Deliverable 2 Presentation Video]()
     
- [2a. View Deliverable 2 Presentation Slides as PDF]()
+ [2a. View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/Sprint%202/Sprint%202%20Deliverable%20Presentation.pdf)
  
- [2b. Download Deliverable 2 Presentation Slides as PowerPoint]()
+ [2b. Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/Sprint%202/Sprint%202%20Deliverable%20Presentation.pptx)
 
- [2c. Sprint 2 Front-End Source Code]() | [Sprint 2 Backend Source Code]()
+ [2c. Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 2 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
 
 
 # Sprint Burndown Charts and Completed Tasks
