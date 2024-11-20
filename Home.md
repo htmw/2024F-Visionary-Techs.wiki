@@ -158,7 +158,7 @@ An overview of how you are going to implement this project goes here
 
  [2c. Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 2 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
 
-[2d. Download Sprint 2 Demo](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%2) | [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=H_peUa0DyYs&ab_channel=VisionaryTechs)
+[2d. Download Sprint 2 Demo](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%202/Sprint%202%20Demo.mp4) | [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=H_peUa0DyYs&ab_channel=VisionaryTechs)
 
 
 
