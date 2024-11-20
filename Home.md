@@ -159,6 +159,7 @@ An overview of how you are going to implement this project goes here
  [2c. Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 2 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
 
 
+
 # Sprint Burndown Charts and Completed Tasks
 
 ## Sprint 1 
@@ -176,7 +177,7 @@ An overview of how you are going to implement this project goes here
    [Watch Deliverable 1 Retrospective](https://www.youtube.com/watch?v=hkazEGwAYBk&feature=youtu.be) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%201/Sprint%201%20Retrospective.mp4)
 
 ## Sprint 2
-   [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=IKzHL22tm1s) | [Download Deliverable 2 Retrospective]()
+   [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=IKzHL22tm1s) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%202/Sprint%202%20Retrospective.mp4)
 
 # Sprint Planning ceremony
 ## Sprint 2
