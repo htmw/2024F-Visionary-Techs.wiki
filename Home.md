@@ -150,13 +150,15 @@ An overview of how you are going to implement this project goes here
 
 ## Sprint 2
 
-[Watch Deliverable 2 Presentation Video]() | [Download Deliverable 2 Presentation Video]()
+[Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=gFgsKnhRCQY) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%202/Sprint%202%20presentation.mp4)
     
  [2a. View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/Sprint%202/Sprint%202%20Deliverable%20Presentation.pdf)
  
  [2b. Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/Sprint%202/Sprint%202%20Deliverable%20Presentation.pptx)
 
  [2c. Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 2 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
+
+[2d. Download Sprint 2 Demo](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%2) | [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=H_peUa0DyYs&ab_channel=VisionaryTechs)
 
 
 
