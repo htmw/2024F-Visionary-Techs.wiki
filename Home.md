@@ -22,7 +22,7 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Satheesh.jpeg" width="250"><br />Satheesh Bollineni(<a href="mailto:student pace email id">sb01975n@pace.edu</a>)<br />UI/UX Developer</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Shiva.jpeg" width="250"><br />Siva Naga Mahesh Kadem(<a href="mailto:student pace email id">Sk39440n@pace.edu</a>)<br />QA Engineer/td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Shiva.jpeg" width="250"><br />Siva Naga Mahesh Kadem(<a href="mailto:student pace email id">Sk39440n@pace.edu</a>)<br />QA Engineer</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Srija.jpeg" width="250"><br />Srija Vanka(<a href="mailto:student pace email id">sv90712n@pace.edu</a>)<br />Front End Developer</td> 
   </tr>
 </table>
