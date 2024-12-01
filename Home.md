@@ -16,14 +16,14 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Ram.jpg" width="250"><br />Ramanjul Reddy Kotlo(<a href="mailto:student pace email id">rk01403n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Sandhya.jpeg" width="250"><br />Sandhya Sri(<a href="mailto:student pace email id">sk85408n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Manish.jpeg" width="250"><br />Manish Chowdary Veeravalli(<a href="mailto:student pace email id">mv47402n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Ram.jpg" width="250"><br />Ramanjul Reddy Kotlo(<a href="mailto:student pace email id">rk01403n@pace.edu</a>)</td><br />Scrum Master
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Sandhya.jpeg" width="250"><br />Sandhya Sri(<a href="mailto:student pace email id">sk85408n@pace.edu</a>)</td><br/>Back End Developer
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Manish.jpeg" width="250"><br />Manish Chowdary Veeravalli(<a href="mailto:student pace email id">mv47402n@pace.edu</a>)</td><br />UI/UX Designer
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Satheesh.jpeg" width="250"><br />Satheesh Bollineni(<a href="mailto:student pace email id">sb01975n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Shiva.jpeg" width="250"><br />Siva Naga Mahesh Kadem(<a href="mailto:student pace email id">Sk39440n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Srija.jpeg" width="250"><br />Srija Vanka(<a href="mailto:student pace email id">sv90712n@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Satheesh.jpeg" width="250"><br />Satheesh Bollineni(<a href="mailto:student pace email id">sb01975n@pace.edu</a>)</td><br />UI/UX Developer
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Shiva.jpeg" width="250"><br />Siva Naga Mahesh Kadem(<a href="mailto:student pace email id">Sk39440n@pace.edu</a>)</td><br />QA Engineer
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Photos/Srija.jpeg" width="250"><br />Srija Vanka(<a href="mailto:student pace email id">sv90712n@pace.edu</a>)</td> <br />Front End Developer
   </tr>
 </table>
 
