@@ -160,6 +160,18 @@ An overview of how you are going to implement this project goes here
 
 [2d. Download Sprint 2 Demo](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%202/Sprint%202%20Demo.mp4) | [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=H_peUa0DyYs&ab_channel=VisionaryTechs)
 
+## Sprint 3
+
+[Watch Deliverable 3 Presentation Video]() | [Download Deliverable 3 Presentation Video]()
+    
+ [3a. View Deliverable 3 Presentation Slides as PDF]()
+ 
+ [3b. Download Deliverable 3 Presentation Slides as PowerPoint]()
+
+ [3c. Sprint 3 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 3 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
+
+[3d. Download Sprint 3 Demo]() | [Watch Sprint 3 Demo]()
+
 
 
 # Sprint Burndown Charts and Completed Tasks
@@ -169,6 +181,9 @@ An overview of how you are going to implement this project goes here
 
 ## Sprint 2
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Burndown%20Chart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Completed%20Tasks.png)
+
+## Sprint 3
+[Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]()
 
 # Retrospective
 
@@ -181,9 +196,15 @@ An overview of how you are going to implement this project goes here
 ## Sprint 2
    [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=IKzHL22tm1s) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Retrospectives/Sprint%202/Sprint%202%20Retrospective.mp4)
 
+## Sprint 3
+   [Watch Deliverable 3 Retrospective]() | [Download Deliverable 3 Retrospective]()
+
 # Sprint Planning ceremony
 ## Sprint 2
 [Watch Sprint 2 Sprint Planning Ceremony](https://www.youtube.com/watch?v=SgpZQTTIiZE) | [Click here to download mp4 File](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%20Planning/sprint%202/Sprint%202%20Planning.mp4)
+
+## Sprint 3
+[Watch Sprint 3 Sprint Planning Ceremony]() | [Click here to download mp4 File]()
 
 # Team Working Agreement
   [Team Working Agreement as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Team%20Agreement/Team%20Agreement.docx)
@@ -222,12 +243,18 @@ An overview of how you are going to implement this project goes here
 ## Sprint 2
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20User%20Stories/Sprint%202%20User%20Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20User%20Stories/Sprint%202%20User%20Stories.xlsx)
 
+## Sprint 3
+[View User Stories Spreadsheet as PDF]() | [View User Stories Spreadsheet as Excel Workbook]()
+
 # Application Test Cases
 ## Sprint 1
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%201%20Test%20Cases.xlsx)
 
 ## Sprint 2
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Test%20Cases/Sprint%202%20Test%20cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Sprint%202%20Test%20Cases/Sprint%202%20Test%20cases.xlsx)
+
+## Sprint 3
+[View Test Cases Spreadsheet as PDF]() | [View Test Cases Spreadsheet as Excel Workbook]()
 
 
 
