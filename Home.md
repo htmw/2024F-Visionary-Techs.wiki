@@ -56,6 +56,10 @@ An overview of how you are going to implement this project goes here
     </tr>
 </table>
 
+
+Final Design
+
+
 ## Frameworks
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
@@ -120,16 +124,27 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-## Project Name Final Application Artifacts
-### Application Manuals
+## DestinEase Final Application Artifacts
 
-### DESTINEASE Technical Paper
+
+## Final MVP video
+ [Watch DestinEase MVP Video]() | [Download DestinEase MVP Video]()
+
+### Deployment Manual
+[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+
+### API Documentation
+[View API Documentation as PDF]() | [Download Documentation as Word Document]()
+
+
+### DestinEase Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.docx)
 
 # CS691 - Fall 2024 Deliverables
 
 
-# Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
+
 ## Sprint 0
 
 [Watch Deliverable 0 Presentation Video](https://youtu.be/nXin_tvAr2g) | [Download Deliverable 0 Presentation Video](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/Sprint%200/Presentation/Sprint%200%20Presentation.mp4)
