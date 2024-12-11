@@ -136,10 +136,10 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 [View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
 
 ### API Documentation
-[View API Documentation as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.pdf) | [Download Documentation as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.docx)
+[View API Documentation as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/API%20Documentation.pdf) | [Download Documentation as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/API%20Documentation.docx)
 
 ### DestinEase Technical Paper
-[View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.docx)
 ***
 # CS691 - Fall 2024 Deliverables
 
