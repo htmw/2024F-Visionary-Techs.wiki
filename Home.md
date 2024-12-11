@@ -1,7 +1,7 @@
 
 # DestinEase-Computer Science Capstone Project CS691
 
-<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Logo/Logo.jpeg" title="AWS" alt="AWS" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Logo/Logo.jpeg" title="AWS" alt="AWS" width="180" height="140"/>&nbsp;
 
 ***
 # DestinEase Project Description 
@@ -57,8 +57,12 @@ An overview of how you are going to implement this project goes here
 </table>
 
 
-Final Design
+## Final Design
 
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture4.png" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture3.png" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture2.png" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture1.png" width="160" height="120"/>&nbsp;
 
 ## Frameworks
 
@@ -124,6 +128,7 @@ Final Design
   </tr>
 </table>
 
+***
 ## DestinEase Final Application Artifacts
 
 
@@ -134,12 +139,11 @@ Final Design
 [View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
 
 ### API Documentation
-[View API Documentation as PDF]() | [Download Documentation as Word Document]()
-
+[View API Documentation as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.pdf) | [Download Documentation as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.docx)
 
 ### DestinEase Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Technical%20Paper.docx)
-
+***
 # CS691 - Fall 2024 Deliverables
 
 
