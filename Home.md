@@ -130,17 +130,18 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 
 
 ## Final MVP video
- [Watch DestinEase MVP Video]() | [Download DestinEase MVP Video]()
+ [Watch DestinEase MVP Video](https://www.youtube.com/watch?v=32NpMXAK-PE) | [Download DestinEase MVP Video](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/MVP/DestineEase%20MVP%20Presentation%20Demo.mp4)
 
-### Deployment Manual
-[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+### DestinEase Installation (Deployment) Manual 
+[View DestinEase Installation Manual as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase_Installation_Manual.pdf) | [Download DestinEase Installation Manual as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase_Installation_Manual.docx)
 
 ### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/API%20Documentation.pdf) | [Download Documentation as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/API%20Documentation.docx)
 
 ### DestinEase Technical Paper
-[View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/Technical%20Paper.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase%20Technical%20Paper.docx)
 ***
+
 # CS691 - Fall 2024 Deliverables
 
 
@@ -178,7 +179,7 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 
 ## Sprint 3
 
-[Watch Deliverable 3 Presentation Video]() | [Download Deliverable 3 Presentation Video]()
+[Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=GuMHVF1B8r0) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/sprint%203/Sprint%203%20Presentation.mp4)
     
  [3a. View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/PPT/sprint%203/Sprint%203%20Deliverable%20Presentation.pdf)
  
@@ -186,7 +187,7 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 
  [3c. Sprint 3 Front-End Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/frontend) | [Sprint 3 Backend Source Code](https://github.com/htmw/2024F-Visionary-Techs/tree/main/Codebase/backend)
 
-[3d. Download Sprint 3 Demo]() | [Watch Sprint 3 Demo]()
+[3d. Download Sprint 3 Demo](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/MVP/DestineEase%20MVP%20Presentation%20Demo.mp4) | [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=32NpMXAK-PE)
 
 
 
