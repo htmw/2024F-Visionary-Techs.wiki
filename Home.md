@@ -30,7 +30,11 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
 ***
 
 # Project Design 
-An overview of how you are going to implement this project goes here
+
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture4.png" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture3.png" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture2.png" width="160" height="120"/>&nbsp;
+<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture1.png" width="160" height="120"/>&nbsp;
 
 # Languages and Tools
 
@@ -56,13 +60,6 @@ An overview of how you are going to implement this project goes here
     </tr>
 </table>
 
-
-## Final Design
-
-<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture4.png" width="160" height="120"/>&nbsp;
-<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture3.png" width="160" height="120"/>&nbsp;
-<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture2.png" width="160" height="120"/>&nbsp;
-<img src="https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20Design/Picture1.png" width="160" height="120"/>&nbsp;
 
 ## Frameworks
 
