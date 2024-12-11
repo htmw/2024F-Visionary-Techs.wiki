@@ -133,7 +133,7 @@ DestinEase is an AI-driven platform that provides personalized travel recommenda
  [Watch DestinEase MVP Video](https://www.youtube.com/watch?v=32NpMXAK-PE) | [Download DestinEase MVP Video](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Videos/MVP/DestineEase%20MVP%20Presentation%20Demo.mp4)
 
 ### DestinEase Deployment Manual 
-[View DestinEase Deployment Manual as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase%20Deployment%20Manual.pdf) | [Download DestinEase Deployment Manual as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase%20Deployment%20Manual.docx)
+[View DestinEase Deployment Manual as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase_Deployment%20_Manual.pdf) | [Download DestinEase Deployment Manual as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/DestinEase_Deployment%20_Manual.docx)
 
 ### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/API%20Documentation.pdf) | [Download Documentation as Word Document](https://github.com/htmw/2024F-Visionary-Techs/blob/main/Documents/Final%20documents/API%20Documentation.docx)
